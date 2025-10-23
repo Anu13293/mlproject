@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+venv_torch/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# Data / results / models - do NOT push large files
+data/
+models/
+best_apl_model.pth
+results/
+output/
+output_pytorch/
+*.h5
+*.ckpt
+
+# OS
+.DS_Store
+Thumbs.db
